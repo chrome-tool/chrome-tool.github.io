@@ -1,0 +1,16 @@
+# Chrome Extension&Theme
+
+> Free Google Chrome extensions and themes. Browse, search and install extensions and themes from the Chrome Web Store.
+
+## Main pages
+
+- [Home](https://chrome-tool.github.io/): Latest Chrome extensions and themes
+- [Extensions](https://chrome-tool.github.io/tags/extension/): Chrome extensions list
+- [Themes](https://chrome-tool.github.io/tags/theme/): Chrome themes list
+- [Tags](https://chrome-tool.github.io/tags/): Browse by tag
+- [Search](https://chrome-tool.github.io/search/): Search extensions and themes
+
+## Optional
+
+- [Privacy Policy](https://chrome-tool.github.io/policy/)
+- [RSS feed](https://chrome-tool.github.io/index.xml)
